@@ -11,12 +11,12 @@ Then change directory if you want to see the Git Status :
 
 `git status`
 
-On Windows, you don't run the code from the *Git for Windows* terminal. \
+On Windows, don't run the code from the *Git for Windows* terminal! \
 Instead open a *native Windows terminal* as administrator, also known as the [*Command Prompt*](https://www.lifewire.com/how-to-open-command-prompt-2618089).
 
 #### To do that, I suggest you hold down the Windows key <kbd>⊞</kbd> and then press <kbd>r</kbd>.
 
-Then type `cmd`, hold down <kbd>ctrl</kbd> + <kbd>↑</kbd> (the *shift* key), and press <kbd>↵</kbd> (the *enter* key).
+Then type `cmd`, hold down <kbd>ctrl</kbd> + <kbd>↑</kbd> (<kbd>*shift*</kbd>), and press <kbd>↵</kbd> (<kbd>*enter*</kbd>).
 
 Navigate to where you cloned the repository, for example :
 
