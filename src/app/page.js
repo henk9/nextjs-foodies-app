@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import ImageSlideshow from '@/components/images/image-slideshow';
+import ImageSlideshow from '@/src/components/images/image-slideshow';
 import styles from './page.module.css';
 
 export default function Home() {

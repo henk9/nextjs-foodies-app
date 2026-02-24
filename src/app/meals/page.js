@@ -1,7 +1,7 @@
 import { Suspense } from 'react';
 import Link from 'next/link';
-import MealsGrid from '@/components/meals/meals-grid';
-import { getMeals } from '@/lib/meals';
+import MealsGrid from '@/src/components/meals/meals-grid';
+import { getMeals } from '@/src/lib/meals';
 import styles from './page.module.css';
 
 export const metadata = {

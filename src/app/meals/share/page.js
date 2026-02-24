@@ -1,8 +1,8 @@
 'use client';
 import { useActionState } from 'react';
-import ImagePicker from '@/components/meals/image-picker';
-import MealsFormSubmit from '@/components/meals/meals-form-submit';
-import { shareMeal } from '@/lib/share-meal';
+import ImagePicker from '@/src/components/meals/image-picker';
+import MealsFormSubmit from '@/src/components/meals/meals-form-submit';
+import { shareMeal } from '@/src/lib/share-meal';
 import styles from './page.module.css';
 
 export default function ShareMealPage() {

@@ -1,24 +1,21 @@
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { getMeal } from '@/lib/meals';
+import { getMeal } from '@/src/lib/meals';
 import styles from './page.module.css';
 
-export async function getMealSlug({ params }) {
-  const { mealSlug } = await params;
+export async function generateMetaData({ params }) {
+  const { mealSlug } = params;
   const meal = getMeal(mealSlug);
-  if (!meal) {
-    notFound();
-  }
-  return await meal;
-}
-
-export async function generateMetadata({ params }) {
-  const meal = await getMealSlug({ params });
+  console.log(meal);
   return { title: meal.title, description: meal.summary };
 }
 
 export default async function MealDetailsPage({ params }) {
-  const meal = await getMealSlug({ params });
+  const { mealSlug } = params;
+  const meal = getMeal(mealSlug);
+  if (!meal) {
+    notFound();
+  }
   const mealInstructions = meal.instructions.replace(/\n/g, '<br />');
   return (
     <>

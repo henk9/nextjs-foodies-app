@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { getMeal } from '@/lib/meals';
+import { getMeal } from '@/src/lib/meals';
 import styles from './page.module.css';
 
 export function generateMetaData({ params }) {

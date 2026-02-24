@@ -1,6 +1,6 @@
 .header {
   gap: 3rem;
-  margin: 3rem auto 5rem auto;
+  margin: 2rem auto 3rem auto;
   width: 90%;
   max-width: 75rem;
   color: #ddd6cb;
@@ -29,7 +29,7 @@
 .main h2 {
   font-family: 'Montserrat', sans-serif;
   font-size: 2rem;
-  margin-bottom: 3rem;
+  margin-bottom: 2rem;
   color: #ddd6cb;
 }
 
@@ -43,7 +43,8 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 2rem;
+  margin-bottom: 3rem;
+  gap: 1rem;
 }
 
 .perks img {
