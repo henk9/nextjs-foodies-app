@@ -11,17 +11,18 @@ Then change directory if you want to see the Git Status :
 
 `git status`
 
-On Windows, you don't run the code from the Git for Windows terminal. \
+On Windows, you don't run the code from the *Git for Windows* terminal. \
 Instead open a *native Windows terminal* as administrator, also known as the [*Command Prompt*](https://www.lifewire.com/how-to-open-command-prompt-2618089).
 
-To do that, I suggest you hold down the Windows key <kbd>⊞</kbd> and then press <kbd>r</kbd>.
+#### To do that, I suggest you hold down the Windows key <kbd>⊞</kbd> and then press <kbd>r</kbd>. \
 Then type `cmd`, hold down <kbd>ctrl</kbd> + <kbd>↑</kbd> (the *shift* key), and press <kbd>↵</kbd> (the *enter* key).
 
 Navigate to where you cloned the repository, for example :
 
 `cd C:\zDown\henke\133-github\nextjs-foodies-app`
 
-Provided that you have already installed [Node.js](https://nodejs.org/en/download), the next steps are to install the project and then run the developer server.
+Have you already installed [Node.js](https://nodejs.org/en/download)? \
+Great! Now install the project and then run the developer server.
 
 ### To install the project, run :
 
@@ -35,7 +36,7 @@ as suggested in [this Stack Overflow answer](https://stackoverflow.com/a/6925968
 
 To see the app in action, visit [`http://localhost:3000/`](http://localhost:3000/).
 
-If it all went well, expect your web browser to display something similar to what is shown in the picture below.
+If all went well, expect your web browser to display something similar to what is shown in the picture below.
 
 You may want to click "Browse Meals", and then maybe "View Details" for one of the meals, for example "Spicy Curry".
 
